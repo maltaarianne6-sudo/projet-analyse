@@ -82,7 +82,3 @@ Les réponses aux cinq questions sont calculées et affichées en fin de `03_ana
 ## Limites
 
 Données synthétiques, 25 clients seulement, comparaisons de moyennes sans test statistique (corrélation, pas causalité), part importante de remises inconnues, quelques lignes sans montant retrouvable, saisonnalité mesurée sur peu d'années. Détail dans le notebook 03.
-
-## Utilisation d'outils d'IA
-
-Ce projet a été réalisé avec l'assistance de Claude (Anthropic) : écriture du code, des notebooks et de ce README, à partir du contenu du cours. Voir le notebook pour le détail du raisonnement. *(Vérifier la règle du module sur l'usage de l'IA et adapter cette section si besoin.)*
